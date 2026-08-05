@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">天氣預報</string>
+
+    <!-- 通用 -->
+    <string name="Prompt">提示</string>
+    <string name="Successful">成功</string>
+    <string name="Error">錯誤</string>
+    <string name="Enter">確定</string>
+    <string name="Cancel">取消</string>
+    <string name="Close">關閉</string>
+    <string name="Exit">退出</string>
+    <string name="Back">返回</string>
+    <string name="Delete">刪除</string>
+    <string name="Warning">警告</string>
+    <string name="Deleting">刪除中...</string>
+    <string name="Loading">讀取中...</string>
+    <string name="waiting">載入中，請稍候...</string>
+    <string name="Check_Waiting">確認中，請稍候...</string>
+    <string name="uploadWaiting">上傳中，請稍後...</string>
+    <string name="Info">資訊</string>
+    <string name="No_Project">無項目</string>
+    <string name="All">全部</string>
+    <string name="NotYet">未完成</string>
+    <string name="Upload">上傳</string>
+    <string name="No_Data_To_Upload">無資料可上傳</string>
+    <string name="AskUpload">確定要上傳?</string>
+    <string name="err_upload_fail">上傳失敗！</string>
+    <string name="err_upper_data_fail">上層資料有誤</string>
+    <string name="err_please_check_database">檢查資料庫是否有誤</string>
+
+    <!-- BaseActivity -->
+    <string name="Exit_Job">您確定要退出作業?</string>
+</resources>
