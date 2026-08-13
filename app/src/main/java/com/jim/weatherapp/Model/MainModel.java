@@ -2,11 +2,11 @@ package com.jim.weatherapp.Model;
 
 import android.content.Context;
 
-import com.jim.weatherapp.Api.ApiConstant;
 import com.jim.weatherapp.Bean.ForecastBean;
 import com.jim.weatherapp.Bean.WeatherBean;
 import com.jim.weatherapp.Contract.BaseContract;
 import com.jim.weatherapp.Contract.MainContract;
+import com.jim.weatherapp.Network.WeatherConfig;
 
 import retrofit2.Call;
 import retrofit2.Callback;
@@ -24,9 +24,9 @@ public class MainModel extends BaseModel implements MainContract.Model {
         Call<WeatherBean> call =
                 service.getCurrentWeather(
                         city,
-                        ApiConstant.API_KEY,
-                        ApiConstant.UNIT,
-                        ApiConstant.LANGUAGE);
+                        WeatherConfig.API_KEY,
+                        WeatherConfig.UNIT,
+                        WeatherConfig.LANGUAGE);
 
         call.enqueue(new Callback<WeatherBean>() {
 
@@ -65,9 +65,9 @@ public class MainModel extends BaseModel implements MainContract.Model {
         Call<ForecastBean> call =
                 service.getForecast(
                         city,
-                        ApiConstant.API_KEY,
-                        ApiConstant.UNIT,
-                        ApiConstant.LANGUAGE);
+                        WeatherConfig.API_KEY,
+                        WeatherConfig.UNIT,
+                        WeatherConfig.LANGUAGE);
 
         call.enqueue(new Callback<ForecastBean>() {
 

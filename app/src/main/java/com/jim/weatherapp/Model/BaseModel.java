@@ -1,27 +1,42 @@
 package com.jim.weatherapp.Model;
 
 import android.content.Context;
-import android.os.Environment;
 
-import com.jim.weatherapp.Api.ApiClient;
-import com.jim.weatherapp.Api.WeatherService;
+import com.jim.weatherapp.Network.WeatherService;
+import com.jim.weatherapp.Network.WeatherConfig;
+
+import retrofit2.Retrofit;
+import retrofit2.converter.gson.GsonConverterFactory;
 
 public class BaseModel {
+
+    private static Retrofit retrofit;
+
     protected WeatherService service;
-    protected Context context; // 操作 ContentProvider 的物件
-    protected String basicURL; // API URL
+    protected Context context; // ?? ContentProvider ?隞?
     protected final long timeout = 30;
 
     public BaseModel(Context context) throws Exception {
 
         this.context = context;
 
-        basicURL = "https://api.openweathermap.org/data/2.5/weather";
-
-        service = ApiClient
-                .getClient()
+        service = getClient()
                 .create(WeatherService.class);
 
+    }
+
+    protected static Retrofit getClient() {
+
+        if (retrofit == null) {
+
+            retrofit = new Retrofit.Builder()
+                    .baseUrl(WeatherConfig.BASE_URL)
+                    .addConverterFactory(GsonConverterFactory.create())
+                    .build();
+
+        }
+
+        return retrofit;
     }
 
     public String getCompleteExceptionMessage(Exception ex) {

@@ -8,8 +8,6 @@ import com.jim.weatherapp.Contract.BaseContract;
 import com.jim.weatherapp.Contract.MainContract;
 import com.jim.weatherapp.Model.MainModel;
 
-import java.util.List;
-
 public class MainPresenter implements MainContract.Presenter {
 
     private MainModel _model;

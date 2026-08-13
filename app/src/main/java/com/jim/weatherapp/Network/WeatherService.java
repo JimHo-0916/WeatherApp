@@ -1,4 +1,4 @@
-package com.jim.weatherapp.Api;
+package com.jim.weatherapp.Network;
 
 import com.jim.weatherapp.Bean.ForecastBean;
 import com.jim.weatherapp.Bean.WeatherBean;

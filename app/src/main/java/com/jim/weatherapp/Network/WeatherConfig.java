@@ -1,9 +1,9 @@
-package com.jim.weatherapp.Api;
+package com.jim.weatherapp.Network;
 
 /**
- * API 相關常數
+ * API constants.
  */
-public class ApiConstant {
+public class WeatherConfig {
 
     /**
      * OpenWeather Base URL
@@ -18,12 +18,12 @@ public class ApiConstant {
             "c030a40e840641c484bde805e314872f";
 
     /**
-     * 單位
+     * Unit
      */
     public static final String UNIT = "metric";
 
     /**
-     * 語言
+     * Language
      */
     public static final String LANGUAGE = "zh_tw";
 
